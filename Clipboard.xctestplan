@@ -1,0 +1,47 @@
+{
+  "configurations" : [
+    {
+      "id" : "AF4E53A3-F52D-4A3E-B9EF-EF728B4C1AAA",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "commandLineArgumentEntries" : [
+      {
+        "argument" : "enable-testing"
+      }
+    ],
+    "environmentVariableEntries" : [
+      {
+        "key" : "CI",
+        "value" : "$(CI)"
+      }
+    ],
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Clipboard.xcodeproj",
+      "identifier" : "DAEE38421E3DBEB100DD2966",
+      "name" : "Clipboard"
+    },
+    "testRepetitionMode" : "retryOnFailure"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:Clipboard.xcodeproj",
+        "identifier" : "DA360DAF1E3DF137005C6F6B",
+        "name" : "ClipboardTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Clipboard.xcodeproj",
+        "identifier" : "DA0EE7B5204657830025FC60",
+        "name" : "ClipboardUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

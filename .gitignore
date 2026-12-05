@@ -1,0 +1,37 @@
+# Finder and per-user IDE state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+.idea/
+
+# Local Xcode and release output
+/.build/
+/build/
+/DerivedData/
+/Debug/
+/Release/
+/dist/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+*.dmg
+*.dmg.sha256
+*.log
+*.tmp
+
+# Local credentials, signing material, and clipboard data
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+/LegacyStoreSample/
+/ScreenshotFixtures-*/

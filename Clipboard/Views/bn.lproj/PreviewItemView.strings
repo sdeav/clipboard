@@ -1,0 +1,12 @@
+"Application" = "";
+"FirstCopyTime" = "";
+"LastCopyTime" = "";
+"NumberOfCopies" = "";
+"PinKey" = "";
+"DeleteKey" = "";
+"UnpinKey" = "";
+"OpenPreview" = "প্রিভিউ দেখাতে {previewKey} চাপুন।";
+"ClosePreview" = "প্রিভিউ লুকাতে {previewKey} চাপুন।";
+"Dimensions" = "মাত্রা:";
+"Size" = "আকার:";
+"EditItem" = "আইটেম সম্পাদনা করুন";
